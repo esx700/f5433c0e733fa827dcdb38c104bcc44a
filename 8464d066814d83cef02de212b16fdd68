@@ -1,8 +1,10 @@
 {
   "appId": 376,
   "domains": [
-    "https://panel.lynx-panel.com"
+    "https://api.lynx-panel.com",
+    "https://panel.lynx-panel.com",
+    "https://panel-api.lynx-panel.com"
   ],
   "healthPath": "/api/v1/health",
-  "updatedAt": "2026-12-12T11:44:59Z"
+  "updatedAt": "2026-12-15T14:19:35Z"
 }
